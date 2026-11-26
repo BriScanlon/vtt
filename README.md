@@ -1,3 +1,5 @@
+> **This repository has moved.** The virtual tabletop now lives in [BriScanlon/living-world-engine](https://github.com/BriScanlon/living-world-engine) under [`vtt/`](https://github.com/BriScanlon/living-world-engine/tree/main/vtt), with its history, linked to the world atlas. This repo is archived and read-only.
+
 # Local-AI Tabletop VTT
 
 An open-source (MIT) virtual tabletop engine for a **physical 32" 4K monitor laid flat on the table**.
